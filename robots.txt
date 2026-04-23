@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/photos/*.tmp$
+
+Sitemap: https://tanawatwt.github.io/pj-car-clinic-design/sitemap.xml
