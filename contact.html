@@ -185,7 +185,7 @@ section.faq{padding:100px 0;background:var(--paper)}
         </div>
       </aside>
 
-      <form class="c-form" aria-labelledby="form-title" onsubmit="event.preventDefault();if(this.website.value){return}this.querySelector('.sent').style.display='flex';this.querySelector('button[type=submit]').disabled=true;">
+      <form class="c-form" id="lead-form" aria-labelledby="form-title" novalidate>
         <h3 id="form-title">ขอใบเสนอราคาฟรี</h3>
         <p>กรอกแบบฟอร์ม หรือส่งรูปรถมาทาง LINE <strong>@pjcarclinic</strong> เราจะตอบกลับภายใน 15 นาที</p>
         <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"/></label></div>
@@ -227,6 +227,9 @@ section.faq{padding:100px 0;background:var(--paper)}
         <div class="sent" role="status" aria-live="polite" style="display:none;margin-top:20px;padding:14px 18px;background:#1a1200;color:var(--orange);border-radius:10px;font-size:14px;align-items:center;gap:10px">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17 4 12"/></svg>
           ส่งคำขอเรียบร้อย เราจะติดต่อกลับภายใน 15 นาที
+        </div>
+        <div class="err" role="status" aria-live="polite" style="display:none;margin-top:20px;padding:14px 18px;background:#3a1111;color:#ffb3b3;border-radius:10px;font-size:14px;gap:10px">
+          ส่งไม่สำเร็จ · กรุณาลองใหม่ หรือติดต่อ <a href="tel:+66835150505" style="color:var(--orange);text-decoration:underline">083-515-0505</a> / LINE <a href="https://line.me/R/ti/p/@pjcarclinic" rel="noopener" target="_blank" style="color:var(--orange);text-decoration:underline">@pjcarclinic</a>
         </div>
       </form>
     </div>
@@ -285,6 +288,51 @@ section.faq{padding:100px 0;background:var(--paper)}
 </section>
 
 </main>
+<script>
+(function(){
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbx7E0gOVv15Qt1bFPdwAcpkDMbVEaoGl3by_dHSX9uPQbnvVibI3Pcy8XUNYxcJeukG/exec';
+  const form = document.getElementById('lead-form');
+  if (!form) return;
+  const btn = form.querySelector('button[type=submit]');
+  const okBox = form.querySelector('.sent');
+  const errBox = form.querySelector('.err');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    okBox.style.display = 'none';
+    errBox.style.display = 'none';
+    if (form.website && form.website.value) return;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    const orig = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = 'กำลังส่ง...';
+
+    const body = new URLSearchParams({
+      name: form.name.value.trim(),
+      phone: form.phone.value.trim(),
+      email: form.email.value.trim(),
+      line: form.line.value.trim(),
+      car: form.car.value.trim(),
+      service: form.service.value,
+      message: form.message.value.trim(),
+      ref: document.referrer || location.href,
+      ua: navigator.userAgent,
+    });
+
+    try {
+      await fetch(ENDPOINT, { method: 'POST', body, mode: 'no-cors' });
+      okBox.style.display = 'flex';
+      form.reset();
+      btn.innerHTML = 'ส่งเรียบร้อย ✓';
+      setTimeout(() => { btn.disabled = false; btn.innerHTML = orig; }, 4000);
+    } catch (err) {
+      errBox.style.display = 'flex';
+      btn.disabled = false;
+      btn.innerHTML = orig;
+    }
+  });
+})();
+</script>
 <script src="assets/partials.js?v=2"></script>
 </body>
 </html>
