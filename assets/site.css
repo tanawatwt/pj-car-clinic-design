@@ -8,6 +8,8 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
+html{scroll-behavior:smooth}
+section[id],div[id]{scroll-margin-top:120px}
 body{font-family:'Inter','Noto Sans Thai',system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.55}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
@@ -20,6 +22,7 @@ a{color:inherit;text-decoration:none}
 .anno{background:#0a0908;color:rgba(255,255,255,0.65);font-size:12px;border-bottom:1px solid rgba(255,255,255,0.06)}
 .anno-inner{max-width:1320px;margin:0 auto;padding:10px 28px;display:flex;gap:24px;align-items:center;justify-content:space-between}
 .anno-left,.anno-right{display:flex;gap:20px;align-items:center}
+.anno span{white-space:nowrap}
 .anno b{color:var(--orange);font-family:'Orbitron',sans-serif;letter-spacing:0.18em;font-size:10.5px}
 .anno .sep{width:1px;height:14px;background:rgba(255,255,255,0.1)}
 
@@ -99,7 +102,8 @@ footer.site{background:#050504;color:rgba(255,255,255,0.7);padding:76px 0 36px}
 /* Mobile nav toggle (hidden on desktop) */
 .nav-toggle{display:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,0.14);background:transparent;color:#fff;cursor:pointer;align-items:center;justify-content:center;padding:0}
 .nav-toggle:hover{border-color:var(--orange);color:var(--orange)}
-.drawer{display:none;position:fixed;inset:56px 0 0 0;background:rgba(8,7,6,0.98);backdrop-filter:blur(14px);z-index:49;padding:32px 28px;overflow-y:auto}
+.drawer{display:none;position:fixed;top:0;right:0;bottom:0;left:0;height:100dvh;background:rgba(8,7,6,0.98);backdrop-filter:blur(14px);z-index:49;padding:96px 28px 40px;overflow-y:auto}
+@supports not (height: 100dvh){.drawer{height:100vh}}
 .drawer.open{display:block}
 .drawer nav{display:flex;flex-direction:column;gap:6px;max-width:1320px;margin:0 auto}
 .drawer nav a{color:#fff;font-family:'Orbitron','Noto Sans Thai',sans-serif;font-size:16px;letter-spacing:0.08em;text-transform:uppercase;padding:18px 6px;border-bottom:1px solid rgba(255,255,255,0.06)}

@@ -97,32 +97,8 @@ section.contact-main{padding:100px 0;background:#fff}
 
 /* Map */
 section.map{padding:0 0 100px;background:#fff}
-.map-box{position:relative;height:480px;border-radius:18px;overflow:hidden;background:#0a0706}
-.map-stage{position:absolute;inset:0;background:
-  radial-gradient(ellipse at 30% 40%,rgba(245,166,35,0.15),transparent 40%),
-  linear-gradient(135deg,#0a0706 0%,#1a1410 100%);
-  background-color:#0a0706}
-.map-stage::before{content:'';position:absolute;inset:0;background-image:
-  linear-gradient(rgba(245,166,35,0.08) 1px,transparent 1px),
-  linear-gradient(90deg,rgba(245,166,35,0.08) 1px,transparent 1px);
-  background-size:40px 40px}
-.map-roads{position:absolute;inset:0}
-.map-road{position:absolute;background:rgba(245,166,35,0.15);border-radius:2px}
-.r1{top:45%;left:0;right:0;height:36px}
-.r2{top:0;bottom:0;left:55%;width:26px}
-.r3{top:20%;left:0;right:0;height:12px;background:rgba(255,255,255,0.06)}
-.r4{top:70%;left:10%;width:30%;height:10px;background:rgba(255,255,255,0.06)}
-.map-pin{position:absolute;top:45%;left:55%;transform:translate(-50%,-100%);z-index:2}
-.map-pin .glow{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,0.4),transparent 70%);animation:pulseGlow 2s infinite;position:absolute;top:-30px;left:-60px}
-@keyframes pulseGlow{0%,100%{transform:scale(1);opacity:0.6}50%{transform:scale(1.4);opacity:0.2}}
-.map-pin .marker{width:46px;height:46px;border-radius:50%;background:var(--orange);color:#1a1200;display:flex;align-items:center;justify-content:center;margin:0 auto;box-shadow:0 8px 20px rgba(245,166,35,0.5);position:relative;z-index:2}
-.map-pin .marker::after{content:'';position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);border:8px solid transparent;border-top-color:var(--orange)}
-.map-pin .label{margin-top:22px;background:#fff;color:#1a1a1a;padding:14px 18px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.3);min-width:240px;text-align:left;position:relative;z-index:2}
-.map-pin .label b{font-family:'Noto Sans Thai',sans-serif;font-size:15px;display:block;margin-bottom:4px}
-.map-pin .label span{font-family:'Orbitron',sans-serif;font-size:10.5px;letter-spacing:0.18em;color:var(--orange);text-transform:uppercase;display:block;margin-bottom:6px}
-.map-pin .label p{font-size:12.5px;color:#666;margin:0;line-height:1.5}
-.map-chrome{position:absolute;top:18px;left:18px;background:rgba(0,0,0,0.5);padding:10px 14px;border-radius:8px;color:#fff;font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:0.2em;backdrop-filter:blur(10px)}
-.map-chrome b{color:var(--orange)}
+.map-box{position:relative;height:480px;border-radius:18px;overflow:hidden;background:#0a0706;border:1px solid var(--line-ink)}
+.map-box iframe{display:block;width:100%;height:100%;border:0}
 
 /* FAQ */
 section.faq{padding:100px 0;background:var(--paper)}
@@ -237,12 +213,12 @@ section.faq{padding:100px 0;background:var(--paper)}
 
 <section class="map">
   <div class="container">
-    <div class="map-box" style="padding:0;overflow:hidden">
+    <div class="map-box">
       <iframe
-        title="แผนที่ PJ Car Clinic อู่ซ่อมสีรถไฟฟ้าบางแค — 123/45 ถ.เพชรเกษม 98/2 แขวงบางแค กรุงเทพฯ"
-        src="https://www.google.com/maps?q=PJ+Car+Clinic+123/45+Phet+Kasem+98/2+Bang+Khae+Bangkok+10160&output=embed"
-        width="100%" height="100%" style="border:0;position:absolute;inset:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-      <a class="btn btn-primary" href="https://www.google.com/maps?q=PJ+Car+Clinic+123/45+Phet+Kasem+98/2+Bang+Khae+Bangkok+10160" rel="noopener" target="_blank" style="position:absolute;bottom:20px;right:20px;z-index:2;box-shadow:0 12px 30px rgba(0,0,0,0.35)">เปิดใน Google Maps →</a>
+        title="แผนที่ PJ Car Clinic อู่ซ่อมสีรถยนต์ไฟฟ้าบางแค — 123/45 ถ.เพชรเกษม 98/2 แขวงบางแค กรุงเทพฯ"
+        src="https://maps.google.com/maps?q=13.7138,100.4074&hl=th&z=16&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=PJ+Car+Clinic+123%2F45+Phet+Kasem+98%2F2+Bang+Khae+Bangkok+10160" rel="noopener" target="_blank" style="position:absolute;bottom:20px;right:20px;z-index:2;box-shadow:0 12px 30px rgba(0,0,0,0.35)">เปิดใน Google Maps →</a>
     </div>
   </div>
 </section>
