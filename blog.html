@@ -82,7 +82,7 @@ section.grid-sec{padding:40px 0 100px;background:#fff}
 .grid-head .ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-ink);background:#fff;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center}
 .grid-head .ctrl button:hover{border-color:var(--ink);background:var(--ink);color:#fff}
 
-.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px}
 .post{display:flex;flex-direction:column;gap:18px;cursor:pointer}
 .post .thumb{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#f4f2ef}
 .post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}

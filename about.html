@@ -58,7 +58,7 @@ section.story{padding:110px 0;background:#fff}
 
 /* Values */
 section.values{padding:100px 0;background:var(--paper)}
-.values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.values-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .value-card{background:#fff;padding:34px 28px;border-radius:14px;border:1px solid var(--line-ink);transition:all .3s}
 .value-card:hover{transform:translateY(-5px);border-color:var(--orange);box-shadow:0 20px 50px -20px rgba(0,0,0,0.15)}
 .value-card .ic{width:52px;height:52px;border-radius:12px;background:#fff7e8;display:flex;align-items:center;justify-content:center;color:var(--orange);margin-bottom:20px}
@@ -67,7 +67,7 @@ section.values{padding:100px 0;background:var(--paper)}
 
 /* Team */
 section.team{padding:110px 0;background:#fff}
-.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .team-card{border-radius:16px;overflow:hidden;background:var(--paper);transition:all .3s}
 .team-card:hover{transform:translateY(-6px)}
 .team-card .photo{aspect-ratio:3/4;background:#ccc;background-size:cover;background-position:center;filter:grayscale(0.2)}

@@ -125,8 +125,8 @@
 
 /* Feature cards strip */
 .feat-strip{background:#fff;padding:0 0 0;margin-top:-50px;position:relative;z-index:2}
-.feat-strip .wrap{max-width:1320px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:16px;border:1px solid var(--line-ink);box-shadow:0 30px 80px -30px rgba(0,0,0,0.25);overflow:hidden}
-.feat-cell{padding:32px 28px;display:flex;gap:18px;align-items:flex-start;border-right:1px solid var(--line-ink);transition:background .2s}
+.feat-strip .wrap{max-width:1320px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:#fff;border-radius:16px;border:1px solid var(--line-ink);box-shadow:0 30px 80px -30px rgba(0,0,0,0.25);overflow:hidden}
+.feat-cell{padding:32px 28px;display:flex;gap:18px;align-items:flex-start;border-right:1px solid var(--line-ink);transition:background .2s;min-width:0}
 .feat-cell:last-child{border-right:none}
 .feat-cell:hover{background:#fafaf8}
 .feat-ic{width:52px;height:52px;border-radius:12px;background:#fff7e8;display:flex;align-items:center;justify-content:center;color:var(--orange);flex-shrink:0;border:1px solid rgba(245,166,35,0.15)}
@@ -173,7 +173,7 @@ section.promo::after{content:'';position:absolute;inset:0;background:linear-grad
 
 /* Workshop circles */
 section.workshop{padding:110px 0;background:#fff}
-.circles-row{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1100px;margin:0 auto}
+.circles-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;max-width:1100px;margin:0 auto}
 .circle-card{text-align:center;position:relative}
 .circle-card .thumb{width:280px;height:280px;border-radius:50%;margin:0 auto 22px;overflow:hidden;border:2px solid rgba(245,166,35,0.15);background-size:cover;background-position:center;position:relative;transition:transform .3s}
 .circle-card:hover .thumb{transform:scale(1.03)}
@@ -191,7 +191,7 @@ section.how .sec-head-center p{color:rgba(255,255,255,0.6)}
 .how-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.25) 0%,rgba(10,7,6,0.85) 100%)}
 .how-photo .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--orange);color:#1a1200;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 0 0 12px rgba(245,166,35,0.15);animation:pulseBtn 2s infinite;z-index:1}
 @keyframes pulseBtn{0%,100%{box-shadow:0 0 0 12px rgba(245,166,35,0.15)}50%{box-shadow:0 0 0 18px rgba(245,166,35,0.05)}}
-.how-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.how-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative}
 @media (max-width:960px){.how-steps{grid-template-columns:1fr}}
 .how-step{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:32px 26px;transition:all .3s;position:relative}
 .how-step:hover{background:rgba(245,166,35,0.06);border-color:rgba(245,166,35,0.3);transform:translateY(-4px)}
@@ -244,7 +244,7 @@ section.tm{padding:110px 0;background:var(--paper)}
 
 /* Blog */
 section.blog{padding:110px 0;background:#fff}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .blog-card{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line-ink);transition:all .3s;cursor:pointer}
 .blog-card:hover{transform:translateY(-4px);box-shadow:0 24px 60px -24px rgba(0,0,0,0.18)}
 .blog-card .img{aspect-ratio:16/10;background-size:cover;background-position:center}
@@ -258,14 +258,52 @@ section.blog{padding:110px 0;background:#fff}
 .blog-card a:hover{color:var(--orange)}
 
 @media (max-width:960px){
-  .home-hero-inner{grid-template-columns:1fr}
-  .home-hero .right{margin:0;border-radius:0;min-height:340px}
-  .feat-strip .wrap{grid-template-columns:1fr 1fr}
-  .feat-cell:nth-child(2){border-right:none}
+  .home-hero-inner{grid-template-columns:1fr;min-height:0;padding:0 20px;gap:0}
+  .home-hero .left{padding:60px 0 70px}
+  .home-hero h1{font-size:clamp(38px,8vw,64px)}
+  .home-hero .right{margin:0;border-radius:14px;min-height:280px;aspect-ratio:16/10}
+  .feat-strip{margin-top:-30px}
+  .feat-strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 16px;padding:0}
+  .feat-cell{padding:24px 18px;border-right:1px solid var(--line-ink)}
+  .feat-cell:nth-child(2n){border-right:none}
   .feat-cell:nth-child(-n+2){border-bottom:1px solid var(--line-ink)}
-  .about-grid,.promo-inner,.tm-inner,.apply-inner{grid-template-columns:1fr}
+  .feat-cell h4{font-size:15px}
+  .feat-cell p{font-size:12px}
+  .feat-ic{width:44px;height:44px}
+  section.about-split{padding:60px 0 50px}
+  .about-grid{gap:32px}
+  .about-img{min-height:260px!important;padding:0!important}
+  section.promo,section.workshop,section.how,section.pricing,section.apply,section.tm,section.blog{padding:60px 0}
+  .promo-card{padding:24px 22px}
+  .promo-card h3{font-size:22px}
+  .circle-card .thumb{width:240px;height:240px}
+  .circles-row{gap:24px}
+  .about-bottom{flex-direction:column;align-items:flex-start;gap:18px}
+  .about-content > p{font-size:15px}
+  .about-content ul{margin-bottom:18px}
+  .about-content,.promo-inner,.tm-inner,.apply-inner{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .promo-inner{grid-template-columns:1fr;gap:32px}
+  .tm-inner{grid-template-columns:1fr;gap:32px}
+  .apply-inner{grid-template-columns:1fr;min-height:0}
+  .apply-left{padding:36px 28px}
   .circles-row,.how-steps,.price-grid,.blog-grid{grid-template-columns:1fr}
-  .apply-right{min-height:260px}
+  .apply-right{min-height:240px}
+}
+@media (max-width:520px){
+  .feat-strip .wrap{grid-template-columns:1fr;margin:0 12px}
+  .feat-cell{border-right:none!important;border-bottom:1px solid var(--line-ink);padding:22px 20px}
+  .feat-cell:last-child{border-bottom:none}
+  .home-hero h1{font-size:clamp(34px,9vw,48px)}
+  .home-hero .sub{font-size:14.5px}
+  .price-card{padding:30px 24px}
+  .home-hero-inner{padding:0 16px}
+  .container{padding:0 18px}
+  section.about-split,section.promo,section.workshop,section.how,section.pricing,section.apply,section.tm,section.blog{padding:48px 0}
+  .sec-head-center{margin-bottom:36px}
+  .sec-head-center h2{font-size:clamp(26px,7vw,36px)}
+  .promo-card .pnum{font-size:11px}
+  .promo-card h3{font-size:20px}
 }
 </style>
 </head>
