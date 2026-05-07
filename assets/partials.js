@@ -28,9 +28,9 @@
           <span>✉ ${EMAIL}</span>
         </div>
         <div class="anno-right">
-          <span><b>OPEN DAILY</b> 08:30 – 18:00</span>
+          <span><b>OPEN MON-SAT</b> 08:30 – 17:30</span>
           <span class="sep"></span>
-          <span>📍 อู่ซ่อมสีรถไฟฟ้า ย่านบางแค กรุงเทพฯ</span>
+          <span>📍 อู่ซ่อมสีรถยนต์ไฟฟ้าบางแค กรุงเทพฯ</span>
         </div>
       </div>
     </div>`;
@@ -74,7 +74,7 @@
             <img src="assets/logo.png" alt="" width="44" height="44"/>
             <div class="b-text"><b>PJ CARCLINIC</b><span>CARE · SERVICE · TRUST</span></div>
           </a>
-          <p>อู่ซ่อมสีรถยนต์และ<strong>อู่ซ่อมสีรถไฟฟ้าบางแค</strong> ครบวงจร บริการด้วยมาตรฐานมืออาชีพ รับประกันงานสี 2 ปี ดูแลรถทุกรุ่น ทั้ง ICE, HEV, PHEV และ EV</p>
+          <p><strong>Body &amp; Paint Specialist</strong> — <strong>อู่ซ่อมสีรถยนต์ไฟฟ้าบางแค</strong> All in One stop service เชี่ยวชาญรถ EV และรถยุโรป ใช้สีนิปปอน 2K ทั้งระบบ กาพ่นเกรดไฮเอน (SATA · DeVilbiss · Sagola) Spectrometer สีตรง รับประกัน 2 ปี</p>
           <div class="socials" aria-label="ช่องทางโซเชียล">
             <a href="${FB_URL}" aria-label="Facebook PJ Car Clinic" rel="noopener" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.5 9.87v-7H8v-3h2.5V9.5c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 3h-2.3v7A10 10 0 0022 12z"/></svg></a>
             <a href="${LINE_URL}" aria-label="LINE ${LINE_ID}" rel="noopener" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.5 7.4 8.3 8.1.6.1.9.5.7 1.1l-.3 1c-.1.3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6 1.5-1.6 2.2-3.3 2.2-5C22 6.6 17.5 3 12 3z"/></svg></a>
@@ -88,12 +88,12 @@
         <div class="foot-col">
           <h5>บริการ</h5>
           <ul>
-            <li><a href="services.html#full-paint">ทำสีรถยนต์ทั้งคัน</a></li>
-            <li><a href="services.html#spot-repair">ซ่อมสีเฉพาะจุด</a></li>
-            <li><a href="services.html#ev">ซ่อมสีรถไฟฟ้า (EV)</a></li>
-            <li><a href="services.html#insurance">เคลมประกัน</a></li>
-            <li><a href="services.html#restore">Restore รถเก่า</a></li>
-            <li><a href="services.html#wrap">Wrap / เคลือบเซรามิก</a></li>
+            <li><a href="services.html#ev">ซ่อมสีรถยนต์ EV / ยุโรป</a></li>
+            <li><a href="services.html#heavy">ซ่อมรถยนต์เสียหายหนัก</a></li>
+            <li><a href="services.html#spot-repair">ซ่อมสีเฉพาะจุด (เริ่ม ฿2,500)</a></li>
+            <li><a href="services.html#insurance">เคลมประกันภัย 10+ บริษัท</a></li>
+            <li><a href="services.html#ceramic">เคลือบเซรามิก</a></li>
+            <li><a href="services.html#wrap">Wrap / ฟิล์มใสกันรอย</a></li>
           </ul>
         </div>
         <div class="foot-col">
@@ -105,7 +105,7 @@
             <li style="margin-top:14px;color:rgba(255,255,255,0.55);max-width:240px;line-height:1.55">
               ${ADDR_LINE}
             </li>
-            <li style="margin-top:10px;color:rgba(255,255,255,0.55)">ทุกวัน 08:30 – 18:00</li>
+            <li style="margin-top:10px;color:rgba(255,255,255,0.55)">จ.-ส. 08:30 – 17:30 (อาทิตย์ปิด)</li>
           </ul>
         </div>
       </div>
