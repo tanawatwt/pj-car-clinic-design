@@ -63,12 +63,9 @@ section.g-masonry{padding:60px 0 100px;background:#fff}
 
 /* Beforeafter feature */
 section.ba{padding:100px 0;background:var(--paper)}
-.ba-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.ba-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line-ink)}
-.ba-card .split{display:grid;grid-template-columns:1fr 1fr;position:relative}
-.ba-card .split > div{aspect-ratio:1;background-size:cover;background-position:center;position:relative}
-.ba-card .split > div span{position:absolute;top:14px;left:14px;background:rgba(0,0,0,0.7);color:#fff;font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:0.22em;padding:5px 10px;border-radius:4px}
-.ba-card .split::after{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--orange);transform:translateX(-50%)}
+.ba-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.ba-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line-ink);display:flex;flex-direction:column}
+.ba-card .composite{aspect-ratio:3/4;background-size:cover;background-position:center;background-color:#1a1a1a}
 .ba-card .body{padding:24px}
 .ba-card .body .tag{font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:0.22em;color:var(--orange);text-transform:uppercase}
 .ba-card .body h3{font-family:'Noto Sans Thai',sans-serif;font-size:22px;margin:8px 0 8px;font-weight:700}
@@ -81,7 +78,8 @@ section.stats{padding:90px 0;background:#0a0706;color:#fff}
 .stat-item h5{font-family:'Noto Sans Thai',sans-serif;font-size:15px;margin:12px 0 0;font-weight:600;color:rgba(255,255,255,0.85)}
 .stat-item p{font-size:12.5px;color:rgba(255,255,255,0.5);margin:4px 0 0}
 
-@media (max-width:960px){.ba-wrap{grid-template-columns:1fr}.stats-row{grid-template-columns:1fr 1fr}}
+@media (max-width:960px){.ba-wrap{grid-template-columns:1fr 1fr}.stats-row{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.ba-wrap{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-page="gallery">
@@ -111,22 +109,22 @@ section.stats{padding:90px 0;background:#0a0706;color:#fff}
 <section class="g-masonry">
   <div class="container">
     <div class="masonry">
-      <div class="tile"><img src="assets/photos/v2/hero.jpg" alt="หน้าอู่ PJ Car Clinic อู่ซ่อมสีรถยนต์ไฟฟ้าบางแค พร้อมรถ EV ภายในโรงงาน" loading="lazy"/><div class="cap"><div class="tag">SHOWROOM</div><h4>หน้าอู่ PJ Car Clinic</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/showroom-pj.jpg" alt="Porsche Taycan EV หน้าโชว์รูม PJ Car Clinic บางแค" loading="lazy"/><div class="cap"><div class="tag">EUROPEAN EV</div><h4>Porsche Taycan — EV Repaint</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/workshop-evs.jpg" alt="โซนซ่อมรถ EV ภายในโรงงาน PJ Car Clinic บางแค" loading="lazy"/><div class="cap"><div class="tag">EV PAINT BAY</div><h4>โซนซ่อมสีรถไฟฟ้า</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/bmw-rear.jpg" alt="BMW 5 Series M Sport ทำสีและขัดเคลือบใหม่ PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">BMW M SPORT</div><h4>BMW 5 Series — Repaint + Coating</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/maybach-detail.jpg" alt="Mercedes Maybach งานเคลือบเซรามิกและขัดเงา" loading="lazy"/><div class="cap"><div class="tag">CERAMIC</div><h4>Maybach — Ceramic Coating</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/everest-matte.jpg" alt="Ford Everest งาน Wrap แมตต์ — PJ Car Clinic บางแค" loading="lazy"/><div class="cap"><div class="tag">MATTE WRAP</div><h4>Ford Everest — Matte Wrap</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/mazda-glossy.jpg" alt="Mazda CX-5 หลังขัดเคลือบเซรามิก เงาวาว — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">GLOSSY FINISH</div><h4>Mazda CX-5 — Polish &amp; Coating</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/bmw-polish.jpg" alt="ช่างขัดเคลือบ BMW White — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">DETAILING</div><h4>BMW White — Machine Polish</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/diag-tablet.jpg" alt="เครื่องสแกนระบบรถ EV (Launch X-431) PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">EV DIAGNOSTIC</div><h4>EV System Scanner</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/detail-2.jpg" alt="งาน Car Detailing — PJ Car Clinic บางแค" loading="lazy"/><div class="cap"><div class="tag">DETAIL WORK</div><h4>Car Detailing</h4></div></div>
-      <div class="tile"><img src="assets/photos/v2/detail-3.jpg" alt="งาน Car Detailing เพิ่มเติม — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">DETAIL WORK</div><h4>Car Detailing</h4></div></div>
-      <div class="tile"><img src="assets/photos/spray-red.jpg" alt="งานพ่นสี Metallic Red ทำสีรถยนต์ทั้งคัน บางแค" loading="lazy"/><div class="cap"><div class="tag">FULL PAINT</div><h4>พ่นสี Metallic Red</h4></div></div>
-      <div class="tile"><img src="assets/photos/red-sports.jpg" alt="งาน Restore รถสปอร์ต custom paint PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">RESTORATION</div><h4>Sports Coupe — Custom</h4></div></div>
-      <div class="tile"><img src="assets/photos/ford-ranger.jpg" alt="งานเคลมประกัน Ford Ranger — ซ่อมสีเคลมประกัน บางแค" loading="lazy"/><div class="cap"><div class="tag">INSURANCE</div><h4>Ford Ranger — Insurance Claim</h4></div></div>
-      <div class="tile"><img src="assets/photos/masking-front.jpg" alt="เตรียมพื้นผิวก่อนพ่นสีรถ masking โดย PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">MASKING</div><h4>เตรียมพื้นผิวก่อนพ่น</h4></div></div>
-      <div class="tile"><img src="assets/photos/honda-city.jpg" alt="งานซ่อมสี Honda City บริเวณห้องเครื่อง" loading="lazy"/><div class="cap"><div class="tag">REPAIR</div><h4>Honda City — Engine Bay</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-1.jpg?v=3" alt="ช่างขัดเคลือบ BMW สีขาว ด้วยเครื่องขัดมือ — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">MACHINE POLISH</div><h4>BMW White — Detail &amp; Polish</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-2.jpg?v=3" alt="โซน EV ภายในอู่ PJ Car Clinic พร้อมรถ BYD รออะไหล่และทำสี" loading="lazy"/><div class="cap"><div class="tag">EV PAINT BAY</div><h4>โซน EV ภายในอู่</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-3.jpg?v=3" alt="Mercedes-AMG E-Class สีดำเงาเงา หลังงานทำสีและขัดเคลือบ" loading="lazy"/><div class="cap"><div class="tag">EUROPEAN</div><h4>Mercedes-AMG E-Class — Gloss Finish</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-4.jpg?v=3" alt="Mercedes-AMG E-Class มุมหน้าตรง งาน Detailing เงาลึก" loading="lazy"/><div class="cap"><div class="tag">CERAMIC</div><h4>AMG E-Class — Ceramic Coating</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-5.jpg?v=3" alt="Mercedes E-Class W211 ทำสีและขัดเคลือบใหม่ — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">RESTORATION</div><h4>Mercedes E-Class — ฟื้นสภาพ</h4></div></div>
+      <div class="tile tall"><img src="assets/photos/v3/gv-6.jpg?v=3" alt="หน้าอู่ PJ Car Clinic โซนรับรถลูกค้า รถยุโรปและรถ EV จอดรอ" loading="lazy"/><div class="cap"><div class="tag">SHOWROOM</div><h4>หน้าอู่ PJ Car Clinic</h4></div></div>
+      <div class="tile tall"><img src="assets/photos/v3/gv-7.jpg?v=3" alt="งานเตรียมรถ EV ก่อนเข้าห้องพ่นสี ภายในอู่ PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">PREP &amp; PAINT</div><h4>EV Prep — ก่อนเข้าห้องพ่น</h4></div></div>
+      <div class="tile tall"><img src="assets/photos/v3/gv-8.jpg?v=3" alt="Porsche Taycan สีขาว หน้าอู่ PJ Car Clinic ขณะรับงานสีรถไฟฟ้า" loading="lazy"/><div class="cap"><div class="tag">EUROPEAN EV</div><h4>Porsche Taycan — EV Service</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-9.jpg?v=3" alt="รถยนต์ไฟฟ้า EV งาน Custom Wrap แต่งลายเหลือง — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">CUSTOM WRAP</div><h4>EV Crossover — Yellow Accent Wrap</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-10.jpg?v=3" alt="Mercedes-Maybach สีดำเงา งานเคลือบเซรามิก ผิวสีเรียบลึก" loading="lazy"/><div class="cap"><div class="tag">CERAMIC</div><h4>Maybach S-Class — Ceramic Coating</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-11.jpg?v=3" alt="Mercedes-Maybach มุมหน้า 3/4 หลังขัดเคลือบเงาเหมือนกระจก" loading="lazy"/><div class="cap"><div class="tag">DETAILING</div><h4>Maybach — Mirror Polish</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-12.jpg?v=3" alt="Mercedes-Maybach S-Class แต่งสี Two-Tone สีไวน์-ทองสุดหรู" loading="lazy"/><div class="cap"><div class="tag">LUXURY WRAP</div><h4>Maybach S-Class — Two-Tone</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-13.jpg?v=3" alt="Mercedes-Benz S-Class สีดำ ท้ายรถ หลังงานทำสีและเคลือบ" loading="lazy"/><div class="cap"><div class="tag">FLAGSHIP</div><h4>Mercedes S-Class — Rear Detail</h4></div></div>
+      <div class="tile"><img src="assets/photos/v3/gv-14.jpg?v=3" alt="Mazda CX-5 สีแดงเงา หลังขัดเคลือบเซรามิก — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">GLASS COATING</div><h4>Mazda CX-5 — Red Gloss</h4></div></div>
+      <div class="tile tall"><img src="assets/photos/v3/gv-15.jpg?v=3" alt="งานติดฟิล์ม PPF บนฝากระโปรงรถ BYD โดยช่าง PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">PPF FILM</div><h4>BYD — PPF Installation</h4></div></div>
+      <div class="tile tall"><img src="assets/photos/v3/gv-16.jpg?v=3" alt="ล้อแม็กซ์รุ่น Vage ดำเงา หลังเปลี่ยนล้อ — PJ Car Clinic" loading="lazy"/><div class="cap"><div class="tag">WHEELS</div><h4>Vage Wheels — Custom Spec</h4></div></div>
     </div>
   </div>
 </section>
@@ -139,25 +137,59 @@ section.stats{padding:90px 0;background:#0a0706;color:#fff}
     </div>
     <div class="ba-wrap">
       <div class="ba-card">
-        <div class="split">
-          <div style="background-image:url('assets/photos/honda-city.jpg');filter:grayscale(1) contrast(0.8)"><span>BEFORE</span></div>
-          <div style="background-image:url('assets/photos/spray-red.jpg')"><span>AFTER</span></div>
-        </div>
+        <div class="composite" style="background-image:url('assets/photos/ba-1.jpg?v=2')" role="img" aria-label="Before and after — กันชนหน้า ก่อนและหลังพ่นสีใหม่"></div>
         <div class="body">
-          <div class="tag">CASE #1024</div>
-          <h3>Honda Civic · ทำสีทั้งคัน</h3>
-          <p>จากสีซีดจางและรอยขีดข่วนรอบคัน คืนสภาพเหมือนออกจากโรงงาน</p>
+          <div class="tag">CASE #01</div>
+          <h3>กันชนหน้า · พ่นสีใหม่</h3>
+          <p>ผิวสีเดิมซีดและมีรอย พ่นสีใหม่ในห้องพ่นพร้อมเคลียร์โค้ตให้เงาเรียบ</p>
         </div>
       </div>
       <div class="ba-card">
-        <div class="split">
-          <div style="background-image:url('assets/photos/truck-repair.jpg');filter:grayscale(1) contrast(0.8)"><span>BEFORE</span></div>
-          <div style="background-image:url('assets/photos/red-sports.jpg')"><span>AFTER</span></div>
-        </div>
+        <div class="composite" style="background-image:url('assets/photos/ba-2.jpg?v=2')" role="img" aria-label="Before and after — บังโคลนข้างขณะเตรียมพ่นและหลังจบงาน"></div>
         <div class="body">
-          <div class="tag">CASE #0987</div>
-          <h3>Toyota Corolla · Restoration</h3>
-          <p>งาน Restore รถอายุ 50 ปี ลอกสีใหม่หมด ปะผุ พ่นสีใหม่เหมือนโชว์รูม</p>
+          <div class="tag">CASE #02</div>
+          <h3>บังโคลนข้าง · ซ่อมและทำสี</h3>
+          <p>มาสก์กิ้งบริเวณข้างคันอย่างพิถีพิถัน พ่นเฉดสีเดิมกลมกลืนทั้งแผง</p>
+        </div>
+      </div>
+      <div class="ba-card">
+        <div class="composite" style="background-image:url('assets/photos/ba-3.jpg?v=2')" role="img" aria-label="Before and after — ฝากระโปรงหน้า ก่อนรองพื้นและหลังพ่นสีจริง"></div>
+        <div class="body">
+          <div class="tag">CASE #03</div>
+          <h3>ฝากระโปรง · ทำสีใหม่</h3>
+          <p>จากชั้นรองพื้นขาว สู่สีจริงเฉดเทาเงาลึก คุณภาพระดับเดียวกับโรงงาน</p>
+        </div>
+      </div>
+      <div class="ba-card">
+        <div class="composite" style="background-image:url('assets/photos/ba-4.jpg?v=3')" role="img" aria-label="Before and after — BMW X3 มุมหน้าซ้าย ก่อนและหลังซ่อม"></div>
+        <div class="body">
+          <div class="tag">CASE #04</div>
+          <h3>BMW X3 · ซ่อมมุมหน้าซ้าย</h3>
+          <p>จากตัวถังบุบจากการชน คืนรูปทรงเดิมและทำสีต่อเนื่องไร้รอยต่อ</p>
+        </div>
+      </div>
+      <div class="ba-card">
+        <div class="composite" style="background-image:url('assets/photos/ba-5.jpg?v=3')" role="img" aria-label="Before and after — BMW X3 มุมมองข้าง ก่อนและหลังซ่อมจบ"></div>
+        <div class="body">
+          <div class="tag">CASE #05</div>
+          <h3>BMW X3 · ฟื้นสภาพเต็มคัน</h3>
+          <p>ตัวถังด้านหน้าเสียหายหนัก คืนสภาพเรียบเงาเหมือนรถใหม่ออกศูนย์</p>
+        </div>
+      </div>
+      <div class="ba-card">
+        <div class="composite" style="background-image:url('assets/photos/ba-6.jpg?v=3')" role="img" aria-label="Before and after — BMW X3 มุมหน้าตรง ก่อนและหลังซ่อม"></div>
+        <div class="body">
+          <div class="tag">CASE #06</div>
+          <h3>BMW X3 · ซ่อมหน้าตรง</h3>
+          <p>ตัดต่อกันชนและไฟหน้าให้ตรงรุ่น พ่นสีกลมกลืนไม่เห็นรอยต่อ</p>
+        </div>
+      </div>
+      <div class="ba-card">
+        <div class="composite" style="background-image:url('assets/photos/ba-7.jpg?v=2')" role="img" aria-label="Before and after — BMW X3 มุมเฉียงหน้า โครงเสียหายและหลังซ่อมจบ"></div>
+        <div class="body">
+          <div class="tag">CASE #07</div>
+          <h3>BMW X3 · ซ่อมโครงสร้างหน้า</h3>
+          <p>โครงสร้างด้านหน้าเสียหายลึก ถอดประกอบใหม่และทำสีเทียบเฉดเดิม</p>
         </div>
       </div>
     </div>

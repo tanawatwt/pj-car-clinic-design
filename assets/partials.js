@@ -11,9 +11,9 @@
 
   const PHONE_DISPLAY = '083-515-0505';
   const PHONE_TEL = '+66835150505';
-  const EMAIL = 'info@pjcarclinic.com';
-  const LINE_ID = '@pjcarclinic';
-  const LINE_URL = 'https://line.me/R/ti/p/@pjcarclinic';
+  const EMAIL = 'info@425curmv.com';
+  const LINE_ID = '@425curmv';
+  const LINE_URL = 'https://line.me/R/ti/p/@425curmv';
   const FB_URL = 'https://facebook.com/pjcarclinic';
   const IG_URL = 'https://instagram.com/pjcarclinic';
   const ADDR_LINE = '123/45 ถ.เพชรเกษม 98/2 แขวงบางแค เขตบางแค กรุงเทพฯ 10160';
